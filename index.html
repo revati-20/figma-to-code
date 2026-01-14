@@ -1,0 +1,858 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce HomePage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .container-padding {
+            padding-left: 135px;
+            padding-right: 135px;
+        }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Top Header -->
+    <div class="bg-black text-white py-2">
+        <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row justify-between items-center px-4 md:px-0">
+            <div class="flex flex-col md:flex-row items-center gap-2">
+                <p class="text-sm font-normal text-left md:text-center">Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</p>
+                <a href="#" class="text-sm font-semibold text-center underline">ShopNow</a>
+            </div>
+            <div class="flex items-center gap-1 mt-2 md:mt-0">
+                <p class="text-sm font-normal text-left">English</p>
+                <span class="text-xs">&#9660;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="max-w-screen-xl mx-auto py-6 border-b">
+        <nav class="flex items-center justify-between px-4 md:px-0">
+            <a href="#" class="text-2xl font-bold text-left">Exclusive</a>
+            <div class="flex gap-12 text-base font-normal">
+                <div class="flex flex-col items-center">
+                    <a href="#" class="text-center">Home</a>
+                    <div class="w-full border-b border-gray-900 mt-1"></div>
+                </div>
+                <a href="#" class="text-center">Contact</a>
+                <a href="#" class="text-center">About</a>
+                <a href="#" class="text-center">Sign Up</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="relative flex items-center bg-gray-100 py-2 px-4 rounded">
+                    <input type="text" placeholder="What are you looking for?" class="bg-transparent outline-none text-sm font-normal w-48 pr-8">
+                    <span class="absolute right-4 text-gray-500">&#128269;</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="#" class="relative">
+                        <span class="text-2xl">&#x2764;</span>
+                        <!-- Wishlist badge can be added here if needed -->
+                    </a>
+                    <a href="#" class="relative">
+                        <span class="text-2xl">&#128722;</span>
+                        <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">2</span>
+                    </a>
+                    <a href="#" class="text-2xl">&#128100;</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-screen-xl mx-auto mt-10 px-4 md:px-0">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Categories Sidebar -->
+            <aside class="w-full lg:w-1/4">
+                <div class="flex flex-col gap-4 py-4 pr-4 border-r">
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-base font-normal text-center">Woman’s Fashion</a>
+                        <span class="text-xs">&#9660;</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-base font-normal text-center">Men’s Fashion</a>
+                        <span class="text-xs">&#9660;</span>
+                    </div>
+                    <a href="#" class="text-base font-normal text-center">Electronics</a>
+                    <a href="#" class="text-base font-normal text-center">Home & Lifestyle</a>
+                    <a href="#" class="text-base font-normal text-center">Medicine</a>
+                    <a href="#" class="text-base font-normal text-center">Sports & Outdoor</a>
+                    <a href="#" class="text-base font-normal text-center">Baby’s & Toys</a>
+                    <a href="#" class="text-base font-normal text-center">Groceries & Pets</a>
+                    <a href="#" class="text-base font-normal text-center">Health & Beauty</a>
+                </div>
+            </aside>
+
+            <!-- Hero Section -->
+            <section class="w-full lg:w-3/4 bg-black text-white p-16 rounded-lg relative overflow-hidden">
+                <div class="flex flex-col items-start gap-4 z-10 relative">
+                    <div class="flex items-center gap-4">
+                        <img src="https://via.placeholder.com/24x28/FFFFFF/000000?text=Apple" alt="Apple Logo" class="w-6 h-7">
+                        <p class="text-base font-normal text-center">iPhone 14 Series</p>
+                    </div>
+                    <h2 class="text-5xl font-semibold text-left mt-4 leading-tight">Up to 10% off Voucher</h2>
+                    <a href="#" class="flex items-center gap-2 mt-8 text-base font-medium text-center">
+                        Shop Now
+                        <span class="border-b border-white"></span>
+                        <span class="text-base">&#8594;</span>
+                    </a>
+                </div>
+                <img src="https://via.placeholder.com/494x370/FF0000/FFFFFF?text=Hero+Image" alt="iPhone 14 Series" class="absolute right-0 top-1/2 -translate-y-1/2 h-[370px] z-0">
+                <div class="flex gap-3 absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
+                    <div class="w-3 h-3 rounded-full bg-gray-600"></div>
+                    <div class="w-3 h-3 rounded-full bg-gray-600"></div>
+                    <div class="w-3 h-3 rounded-full bg-white"></div>
+                    <div class="w-3 h-3 rounded-full bg-gray-600"></div>
+                    <div class="w-3 h-3 rounded-full bg-gray-600"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Flash Sales Section -->
+        <section class="mt-24">
+            <div class="flex justify-between items-end">
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-5 h-10 bg-red-500 rounded"></div>
+                        <p class="text-base font-semibold text-left text-red-500">Today’s</p>
+                    </div>
+                    <h2 class="text-4xl font-semibold text-left">Flash Sales</h2>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="flex items-start gap-1">
+                        <div class="flex flex-col items-center">
+                            <p class="text-3xl font-bold text-left">03</p>
+                            <p class="text-xs font-medium text-left">Days</p>
+                        </div>
+                        <div class="flex flex-col gap-2 mx-1">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-1">
+                        <div class="flex flex-col items-center">
+                            <p class="text-3xl font-bold text-left">23</p>
+                            <p class="text-xs font-medium text-left">Hours</p>
+                        </div>
+                        <div class="flex flex-col gap-2 mx-1">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-1">
+                        <div class="flex flex-col items-center">
+                            <p class="text-3xl font-bold text-left">19</p>
+                            <p class="text-xs font-medium text-left">Minutes</p>
+                        </div>
+                        <div class="flex flex-col gap-2 mx-1">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-1">
+                        <div class="flex flex-col items-center">
+                            <p class="text-3xl font-bold text-left">56</p>
+                            <p class="text-xs font-medium text-left">Seconds</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8592;</div>
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8594;</div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap gap-8 mt-16 justify-center">
+                <!-- Product Card 1 -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-sm">-40%</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Gamepad" alt="HAVIT HV-G92 Gamepad" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">HAVIT HV-G92 Gamepad</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$120</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$160</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(88)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-sm">-35%</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Keyboard" alt="AK-900 Wired Keyboard" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">AK-900 Wired Keyboard</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$960</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$1160</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(75)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-sm">-30%</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Monitor" alt="IPS LCD Gaming Monitor" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">IPS LCD Gaming Monitor</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$370</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$400</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(99)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-sm">-25%</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Chair" alt="S-Series Comfort Chair" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">S-Series Comfort Chair</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$375</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$400</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#189;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(99)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-16">
+                <button class="bg-red-500 text-white px-12 py-4 rounded text-base font-medium">View All Products</button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="mt-24">
+            <div class="flex justify-between items-end">
+                <div class="flex flex-col gap-5">
+                    <div class="flex items-center gap-4">
+                        <div class="w-5 h-10 bg-red-500 rounded"></div>
+                        <p class="text-base font-semibold text-left text-red-500">Categories</p>
+                    </div>
+                    <h2 class="text-4xl font-semibold text-left">Browse By Category</h2>
+                </div>
+                <div class="flex gap-2">
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8592;</div>
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8594;</div>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-8 mt-16 justify-center">
+                <!-- Category Card 1 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#128241;</span>
+                    <p class="text-base font-normal text-left">Phones</p>
+                </div>
+                <!-- Category Card 2 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#128187;</span>
+                    <p class="text-base font-normal text-left">Computers</p>
+                </div>
+                <!-- Category Card 3 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#9200;</span>
+                    <p class="text-base font-normal text-left">SmartWatch</p>
+                </div>
+                <!-- Category Card 4 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#128247;</span>
+                    <p class="text-base font-normal text-left">Camera</p>
+                </div>
+                <!-- Category Card 5 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#127911;</span>
+                    <p class="text-base font-normal text-left">HeadPhones</p>
+                </div>
+                <!-- Category Card 6 -->
+                <div class="w-[170px] h-[145px] border border-gray-300 rounded flex flex-col items-center justify-center gap-4 hover:bg-red-500 hover:text-white transition-colors duration-300 group">
+                    <span class="text-4xl text-gray-800 group-hover:text-white">&#127918;</span>
+                    <p class="text-base font-normal text-left">Gaming</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Selling Products Section -->
+        <section class="mt-24">
+            <div class="flex justify-between items-end">
+                <div class="flex flex-col gap-5">
+                    <div class="flex items-center gap-4">
+                        <div class="w-5 h-10 bg-red-500 rounded"></div>
+                        <p class="text-base font-semibold text-left text-red-500">This Month</p>
+                    </div>
+                    <h2 class="text-4xl font-semibold text-left">Best Selling Products</h2>
+                </div>
+                <button class="bg-red-500 text-white px-12 py-4 rounded text-base font-medium">View All</button>
+            </div>
+
+            <div class="flex flex-wrap gap-8 mt-16 justify-center">
+                <!-- Product Card 1 (No Discount) -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Coat" alt="The north coat" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">The north coat</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$260</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$360</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(65)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 (No Discount) -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Bag" alt="Gucci duffle bag" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Gucci duffle bag</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$960</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$1160</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#189;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(65)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 (No Discount) -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Cooler" alt="RGB liquid CPU Cooler" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">RGB liquid CPU Cooler</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$160</p>
+                            <p class="text-base font-medium text-gray-500 line-through">$170</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#189;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(65)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 (No Discount) -->
+                <div class="w-[270px]">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Bookshelf" alt="Small BookSelf" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Small BookSelf</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$360</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(65)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhance Your Music Experience Banner -->
+        <section class="mt-24 bg-black text-white p-16 rounded-lg flex flex-col md:flex-row items-center justify-between">
+            <div class="flex flex-col gap-4 text-center md:text-left">
+                <p class="text-base font-normal text-green-400">Categories</p>
+                <h2 class="text-5xl font-semibold leading-tight">Enhance Your Music Experience</h2>
+                <div class="flex items-center justify-center md:justify-start gap-6 mt-4">
+                    <div class="w-16 h-16 rounded-full bg-white text-black flex flex-col items-center justify-center p-2">
+                        <p class="text-base font-semibold text-left">05</p>
+                        <p class="text-xs font-normal text-left -mt-1">Days</p>
+                    </div>
+                    <div class="w-16 h-16 rounded-full bg-white text-black flex flex-col items-center justify-center p-2">
+                        <p class="text-base font-semibold text-left">23</p>
+                        <p class="text-xs font-normal text-left -mt-1">Hours</p>
+                    </div>
+                    <div class="w-16 h-16 rounded-full bg-white text-black flex flex-col items-center justify-center p-2">
+                        <p class="text-base font-semibold text-left">59</p>
+                        <p class="text-xs font-normal text-left -mt-1">Minutes</p>
+                    </div>
+                    <div class="w-16 h-16 rounded-full bg-white text-black flex flex-col items-center justify-center p-2">
+                        <p class="text-base font-semibold text-left">35</p>
+                        <p class="text-xs font-normal text-left -mt-1">Seconds</p>
+                    </div>
+                </div>
+                <button class="bg-green-500 text-white px-12 py-4 rounded mt-8 text-base font-medium w-fit self-center md:self-start">Buy Now!</button>
+            </div>
+            <img src="https://via.placeholder.com/500x350/FF0000/FFFFFF?text=JBL+Boombox" alt="JBL Boombox" class="mt-8 md:mt-0 max-w-full md:max-w-md object-contain">
+        </section>
+
+        <!-- Explore Our Products Section -->
+        <section class="mt-24">
+            <div class="flex justify-between items-end">
+                <div class="flex flex-col gap-5">
+                    <div class="flex items-center gap-4">
+                        <div class="w-5 h-10 bg-red-500 rounded"></div>
+                        <p class="text-base font-semibold text-left text-red-500">Our Products</p>
+                    </div>
+                    <h2 class="text-4xl font-semibold text-left">Explore Our Products</h2>
+                </div>
+                <div class="flex gap-2">
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8592;</div>
+                    <div class="w-9 h-9 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer">&#8594;</div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+                <!-- Product Card 1 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Dog+Food" alt="Breed Dry Dog Food" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Breed Dry Dog Food</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$100</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9734;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(35)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=DSLR" alt="CANON EOS DSLR Camera" class="h-44 object-contain">
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">CANON EOS DSLR Camera</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$360</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(95)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Laptop" alt="ASUS FHD Gaming Laptop" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">ASUS FHD Gaming Laptop</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$700</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(325)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Skincare" alt="Curology Product Set" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Curology Product Set</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$500</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(145)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-8">
+                <!-- Product Card 5 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-green-500 text-white text-xs px-2 py-1 rounded-sm">NEW</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Electric+Car" alt="Kids Electric Car" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Kids Electric Car</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$960</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(65)</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <div class="w-4 h-4 rounded-full bg-red-500 cursor-pointer border border-gray-300"></div>
+                            <div class="w-4 h-4 rounded-full bg-blue-500 cursor-pointer border border-gray-300"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Cleats" alt="Jr. Zoom Soccer Cleats" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Jr. Zoom Soccer Cleats</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$1160</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(35)</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <div class="w-4 h-4 rounded-full bg-red-500 cursor-pointer border border-gray-300"></div>
+                            <div class="w-4 h-4 rounded-full bg-blue-500 cursor-pointer border border-gray-300"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <span class="absolute top-3 left-3 bg-green-500 text-white text-xs px-2 py-1 rounded-sm">NEW</span>
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Gamepad" alt="GP11 Shooter USB Gamepad" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">GP11 Shooter USB Gamepad</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$660</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#189;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(55)</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <div class="w-4 h-4 rounded-full bg-red-500 cursor-pointer border border-gray-300"></div>
+                            <div class="w-4 h-4 rounded-full bg-blue-500 cursor-pointer border border-gray-300"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 -->
+                <div class="w-full">
+                    <div class="relative h-60 bg-gray-100 rounded-md flex items-center justify-center">
+                        <div class="absolute top-3 right-3 flex flex-col gap-2">
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#x2764;</div>
+                            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center cursor-pointer">&#128065;</div>
+                        </div>
+                        <img src="https://via.placeholder.com/190x180/CCCCCC/FFFFFF?text=Jacket" alt="Quilted Satin Jacket" class="h-44 object-contain">
+                        <button class="bg-black text-white w-full py-2 absolute bottom-0 left-0 rounded-b-md text-base font-medium">Add To Cart</button>
+                    </div>
+                    <div class="mt-4 flex flex-col gap-2">
+                        <h3 class="text-base font-medium text-left">Quilted Satin Jacket</h3>
+                        <div class="flex gap-3 items-center">
+                            <p class="text-base font-medium text-red-500">$660</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-yellow-500">&#9733;&#9733;&#9733;&#9733;&#189;&#9734;</span>
+                            <p class="text-sm font-semibold text-left text-gray-500">(55)</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <div class="w-4 h-4 rounded-full bg-red-500 cursor-pointer border border-gray-300"></div>
+                            <div class="w-4 h-4 rounded-full bg-blue-500 cursor-pointer border border-gray-300"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center mt-16">
+                <button class="bg-red-500 text-white px-12 py-4 rounded text-base font-medium">View All Products</button>
+            </div>
+        </section>
+
+        <!-- New Arrival Section -->
+        <section class="mt-24">
+            <div class="flex flex-col gap-5">
+                <div class="flex items-center gap-4">
+                    <div class="w-5 h-10 bg-red-500 rounded"></div>
+                    <p class="text-base font-semibold text-left text-red-500">Featured</p>
+                </div>
+                <h2 class="text-4xl font-semibold text-left">New Arrival</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
+                <!-- PlayStation 5 Card (Large) -->
+                <div class="relative bg-black text-white rounded-lg p-8 pb-0 flex flex-col justify-end min-h-[400px]">
+                    <img src="https://via.placeholder.com/500x300/FF0000/FFFFFF?text=PS5" alt="PlayStation 5" class="absolute right-0 top-1/2 -translate-y-1/2 md:top-auto md:bottom-0 object-contain w-full md:w-3/4 h-auto max-h-full">
+                    <div class="relative z-10 w-full md:w-1/2">
+                        <h3 class="text-3xl font-semibold text-left">PlayStation 5</h3>
+                        <p class="text-sm font-normal text-left mt-4">Black and White version of the PS5 coming out on sale.</p>
+                        <a href="#" class="inline-flex flex-col items-start mt-8 text-base font-medium text-center">
+                            Shop Now
+                            <span class="w-full border-b border-white mt-1"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-8">
+                    <!-- Women's Collections Card (Medium) -->
+                    <div class="relative bg-gray-900 text-white rounded-lg p-8 pb-0 flex flex-col justify-end min-h-[200px]">
+                        <img src="https://via.placeholder.com/300x180/000000/FFFFFF?text=Woman" alt="Women’s Collections" class="absolute right-0 top-1/2 -translate-y-1/2 object-contain h-full w-auto">
+                        <div class="relative z-10 w-1/2">
+                            <h3 class="text-3xl font-semibold text-left">Women’s Collections</h3>
+                            <p class="text-sm font-normal text-left mt-4">Featured woman collections that give you another vibe.</p>
+                            <a href="#" class="inline-flex flex-col items-start mt-4 text-base font-medium text-center">
+                                Shop Now
+                                <span class="w-full border-b border-white mt-1"></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <!-- Speakers Card (Small) -->
+                        <div class="relative bg-black text-white rounded-lg p-6 pb-0 flex flex-col justify-end min-h-[180px]">
+                            <img src="https://via.placeholder.com/150x120/000000/FFFFFF?text=Speakers" alt="Speakers" class="absolute right-0 top-1/2 -translate-y-1/2 object-contain h-full w-auto">
+                            <div class="relative z-10">
+                                <h3 class="text-3xl font-semibold text-left">Speakers</h3>
+                                <p class="text-sm font-normal text-left mt-2">Amazon wireless speakers</p>
+                                <a href="#" class="inline-flex flex-col items-start mt-4 text-base font-medium text-center">
+                                    Shop Now
+                                    <span class="w-full border-b border-white mt-1"></span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Perfume Card (Small) -->
+                        <div class="relative bg-black text-white rounded-lg p-6 pb-0 flex flex-col justify-end min-h-[180px]">
+                            <img src="https://via.placeholder.com/150x120/000000/FFFFFF?text=Perfume" alt="Perfume" class="absolute right-0 top-1/2 -translate-y-1/2 object-contain h-full w-auto">
+                            <div class="relative z-10">
+                                <h3 class="text-3xl font-semibold text-left">Perfume</h3>
+                                <p class="text-sm font-normal text-left mt-2">GUCCI INTENSE OUD EDP</p>
+                                <a href="#" class="inline-flex flex-col items-start mt-4 text-base font-medium text-center">
+                                    Shop Now
+                                    <span class="w-full border-b border-white mt-1"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="mt-32 mb-16 flex flex-wrap justify-around gap-12">
+            <!-- Service 1 -->
+            <div class="flex flex-col items-center text-center gap-4 max-w-[250px]">
+                <div class="w-20 h-20 rounded-full bg-gray-900 flex items-center justify-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center">
+                        <span class="text-3xl text-white">&#128666;</span> <!-- Delivery icon -->
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-left">FREE AND FAST DELIVERY</h3>
+                <p class="text-sm font-normal text-center">Free delivery for all orders over $140</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="flex flex-col items-center text-center gap-4 max-w-[250px]">
+                <div class="w-20 h-20 rounded-full bg-gray-900 flex items-center justify-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center">
+                        <span class="text-3xl text-white">&#128222;</span> <!-- Customer Service icon -->
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-left">24/7 CUSTOMER SERVICE</h3>
+                <p class="text-sm font-normal text-left">Friendly 24/7 customer support</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="flex flex-col items-center text-center gap-4 max-w-[250px]">
+                <div class="w-20 h-20 rounded-full bg-gray-900 flex items-center justify-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center">
+                        <span class="text-3xl text-white">&#128176;</span> <!-- Money Back icon -->
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-left">MONEY BACK GUARANTEE</h3>
+                <p class="text-sm font-normal text-left">We return money within 30 days</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-300 py-16 px-4 md:px-32 mt-24">
+        <div class="flex flex-col md:flex-row justify-between gap-8 md:gap-16">
+            <div class="flex flex-col gap-4 min-w-[200px]">
+                <h2 class="text-2xl font-bold text-left text-white">Exclusive</h2>
+                <p class="text-xl font-medium text-left">Subscribe</p>
+                <p class="text-base font-normal text-left">Get 10% off your first order</p>
+                <div class="relative flex items-center border border-gray-500 rounded py-2 px-4">
+                    <input type="email" placeholder="Enter your email" class="bg-transparent outline-none text-base font-normal w-full pr-8">
+                    <span class="absolute right-4 text-white">&#9993;</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 min-w-[150px]">
+                <p class="text-xl font-medium text-left">Support</p>
+                <div class="flex flex-col gap-4">
+                    <p class="text-base font-normal text-left">111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.</p>
+                    <p class="text-base font-normal text-left">exclusive@gmail.com</p>
+                    <p class="text-base font-normal text-left">+88015-88888-9999</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 min-w-[150px]">
+                <p class="text-xl font-medium text-left">Account</p>
+                <div class="flex flex-col gap-4">
+                    <a href="#" class="text-base font-normal text-left">My Account</a>
+                    <a href="#" class="text-base font-normal text-left">Login / Register</a>
+                    <a href="#" class="text-base font-normal text-left">Cart</a>
+                    <a href="#" class="text-base font-normal text-left">Wishlist</a>
+                    <a href="#" class="text-base font-normal text-left">Shop</a>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 min-w-[150px]">
+                <p class="text-xl font-medium text-left">Quick Link</p>
+                <div class="flex flex-col gap-4">
+                    <a href="#" class="text-base font-normal text-left">Privacy Policy</a>
+                    <a href="#" class="text-base font-normal text-left">Terms Of Use</a>
+                    <a href="#" class="text-base font-normal text-left">FAQ</a>
+                    <a href="#" class="text-base font-normal text-left">Contact</a>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 min-w-[180px]">
+                <p class="text-xl font-medium text-left">Download App</p>
+                <div class="flex flex-col gap-2">
+                    <p class="text-sm font-medium text-left">Save $3 with App New User Only</p>
+                    <div class="flex gap-2 items-center">
+                        <img src="https://via.placeholder.com/76x76/333333/FFFFFF?text=QR" alt="QR Code" class="w-16 h-16 object-contain">
+                        <div class="flex flex-col gap-1">
+                            <img src="https://via.placeholder.com/110x40/333333/FFFFFF?text=GooglePlay" alt="Google Play" class="h-10 object-contain">
+                            <img src="https://via.placeholder.com/110x40/333333/FFFFFF?text=AppStore" alt="App Store" class="h-10 object-contain">
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-4 mt-4">
+                    <a href="#" class="text-xl text-white">&#x1F4F1;</a> <!-- Placeholder for Facebook -->
+                    <a href="#" class="text-xl text-white">&#x1F4F1;</a> <!-- Placeholder for Twitter -->
+                    <a href="#" class="text-xl text-white">&#x1F4F1;</a> <!-- Placeholder for Instagram -->
+                    <a href="#" class="text-xl text-white">&#x1F4F1;</a> <!-- Placeholder for LinkedIn -->
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-700 pt-6 mt-16 text-center">
+            <p class="text-base font-normal text-gray-500 flex items-center justify-center gap-1">
+                <span class="text-xl">&#169;</span>
+                Copyright Rimel 2022. All right reserved
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+```
